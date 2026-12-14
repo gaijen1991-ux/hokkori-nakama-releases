@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "version_code": 2,
-  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.0/hokkori-nakama-0.2.0.apk",
+  "version": "0.2.1",
+  "version_code": 3,
+  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.1/hokkori-nakama-0.2.1.apk",
   "url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases",
-  "notes": "Первая тестовая сборка"
+  "notes": "Настоящая походка, новый интерфейс, поглаживание и игрушки"
 }
