@@ -1,7 +1,7 @@
 {
-  "version": "0.2.3",
-  "version_code": 5,
-  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.3/hokkori-nakama-0.2.3.apk",
+  "version": "0.2.4",
+  "version_code": 6,
+  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.4/hokkori-nakama-0.2.4.apk",
   "url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases",
-  "notes": "Обустрой двор сам: магазин, расстановка предметов"
+  "notes": "Шкалы ниже камеры, прокрутка пальцем, приближение щипком"
 }
