@@ -1,7 +1,7 @@
 {
-  "version": "0.2.4",
-  "version_code": 6,
-  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.4/hokkori-nakama-0.2.4.apk",
+  "version": "0.2.5",
+  "version_code": 7,
+  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.5/hokkori-nakama-0.2.5.apk",
   "url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases",
-  "notes": "Шкалы ниже камеры, прокрутка пальцем, приближение щипком"
+  "notes": "Цены в магазине, отдаление до всей панорамы"
 }
