@@ -1,7 +1,7 @@
 {
-  "version": "0.2.1",
-  "version_code": 3,
-  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.1/hokkori-nakama-0.2.1.apk",
+  "version": "0.2.2",
+  "version_code": 4,
+  "apk_url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases/download/v0.2.2/hokkori-nakama-0.2.2.apk",
   "url": "https://github.com/gaijen1991-ux/hokkori-nakama-releases/releases",
-  "notes": "Настоящая походка, новый интерфейс, поглаживание и игрушки"
+  "notes": "Ходьба на четырёх лапах"
 }
